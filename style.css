@@ -1,0 +1,79 @@
+/*Colors and fonts*/
+body {
+	background: white;
+	color: rgb(50,50,50);
+	font-family: Lora, serif;
+	font-size: 17px;
+}
+h1, h2, h3 {
+	font-family: Roboto, sans-serif;
+}
+h1 {
+	color: black;
+	font-size: 32px;
+	font-weight: 900;
+}
+h2 {
+	color: black;
+	font-size: 24px; 
+	font-weight: 600;
+}
+a {
+	text-decoration: none;
+	font-family: Roboto, sans-serif;
+	color: #66C3FF;
+	transition: color 0.3s ease;
+}
+a:hover {
+	color: #53D8FB;
+	font-family: Roboto, sans-serif;
+}
+ 
+#img {
+	width: 100px;
+	length: 100px;
+}
+
+.container {
+	margin: 100px auto;
+	width: 1300px;
+}
+
+@media (max-width: 500px) {
+	.container 	{
+		witdh: 400px;
+    }
+}
+
+@media (max-width: 760px) {
+	.container 	{
+		witdh: 600px;
+    }
+}
+.card-white {
+	background: ;                       
+    padding: 30px;                            
+    border-radius: 4px;                        
+    box-shadow: 0 10px 30px rgba(60,60,60,.3);
+    margin: 30px;
+    text-align: justify;
+}
+
+.img-circle {
+	border-radius: 50%;
+}
+
+.button-blue {
+	background-color: #66C3FF;
+	color: white;
+    padding: 15px 20px;
+    border-radius: 4px;
+}
+
+.horizontal-list {
+    list-style: none;
+    padding-left: 0px;
+}
+
+     
+
